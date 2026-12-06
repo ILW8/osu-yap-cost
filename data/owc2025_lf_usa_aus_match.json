@@ -1,0 +1,8781 @@
+{
+ "match": {
+  "id": 120062857,
+  "start_time": "2025-12-13T03:51:54Z",
+  "end_time": "2025-12-13T05:53:38Z",
+  "name": "OWC2025: (United States) VS (Australia)"
+ },
+ "events": [
+  {
+   "id": 2477468815,
+   "detail": {
+    "type": "match-created"
+   },
+   "timestamp": "2025-12-13T03:51:54Z",
+   "user_id": 7696512
+  },
+  {
+   "id": 2477469271,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:55:56Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477469272,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:55:56Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477469450,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:57:55Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477469461,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:58:01Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477469466,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:58:01Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477469467,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:58:01Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477469505,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:58:24Z",
+   "user_id": 8181420
+  },
+  {
+   "id": 2477469516,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T03:58:29Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477469651,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T03:59:37Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477469655,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T03:59:39Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477469685,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T03:59:57Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477469721,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:00:25Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477469820,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:01:40Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477469859,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:02:10Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477469976,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:03:25Z",
+   "user_id": 8181420
+  },
+  {
+   "id": 2477469977,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:03:26Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477470145,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:05:34Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477470216,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:06:22Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477470224,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:06:25Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477470228,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:06:27Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477470244,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:06:39Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477470267,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:06:49Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477470331,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:07:19Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477470355,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:07:31Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477470410,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:07:59Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477470419,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:08:03Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477470442,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:08:12Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477470443,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:08:12Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477470444,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:08:13Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477470446,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:08:15Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477470448,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:08:17Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477470454,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:08:20Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477470496,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:08:47Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5425903,
+    "id": 629969347,
+    "start_time": "2025-12-13T04:08:47Z",
+    "end_time": "2025-12-13T04:13:36Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475209,
+     "difficulty_rating": 8.6449,
+     "id": 5425903,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "graveyard",
+     "total_length": 276,
+     "user_id": 270377,
+     "version": "Grand Reset",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "Falcom Sound Team jdk",
+      "artist_unicode": "Falcom Sound Team jdk",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475209/covers/cover.jpg?1767544240",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475209/covers/cover@2x.jpg?1767544240",
+       "card": "https://assets.ppy.sh/beatmaps/2475209/covers/card.jpg?1767544240",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475209/covers/card@2x.jpg?1767544240",
+       "list": "https://assets.ppy.sh/beatmaps/2475209/covers/list.jpg?1767544240",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475209/covers/list@2x.jpg?1767544240",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475209/covers/slimcover.jpg?1767544240",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475209/covers/slimcover@2x.jpg?1767544240"
+      },
+      "creator": "jonathanlfj",
+      "favourite_count": 30,
+      "genre_id": 11,
+      "hype": null,
+      "id": 2475209,
+      "language_id": 5,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 10054,
+      "preview_url": "https://b.ppy.sh/preview/2475209.mp3",
+      "source": "英雄伝説 碧の軌跡",
+      "spotlight": false,
+      "status": "graveyard",
+      "title": "Azure Destiny",
+      "title_unicode": "Azure Destiny",
+      "track_id": null,
+      "user_id": 270377,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 4,
+       "great": 1617,
+       "ok": 1,
+       "meh": 5
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9945707846752715,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 514988,
+      "max_combo": 1165,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 514988,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 12,
+       "great": 1593,
+       "ok": 18,
+       "meh": 4
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.98320016390084,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 417210,
+      "max_combo": 691,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 417210,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 14,
+       "great": 1603,
+       "ok": 8,
+       "meh": 2
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9870928088506453,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 437022,
+      "max_combo": 872,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 437022,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 12,
+       "great": 1598,
+       "ok": 11,
+       "meh": 6
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9850440483507478,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 408347,
+      "max_combo": 813,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 408347,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 17,
+       "great": 1606,
+       "ok": 3,
+       "meh": 1
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9878098750256095,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 401688,
+      "max_combo": 631,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 401688,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 7,
+       "great": 1601,
+       "ok": 19
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9879123130506043,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 436518,
+      "max_combo": 767,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 436518,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 7,
+       "great": 1590,
+       "ok": 28,
+       "meh": 2
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.98320016390084,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 434256,
+      "max_combo": 816,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 434256,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 4,
+       "great": 1601,
+       "ok": 21,
+       "meh": 1
+      },
+      "beatmap_id": 5425903,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9884245031755787,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:08:47Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 522839,
+      "max_combo": 1224,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 522839,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477471011,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:13:52Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477471017,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:13:55Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477471032,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:14:10Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471036,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:14:12Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477471046,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:14:21Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477471047,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:14:23Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477471050,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:14:24Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477471063,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:14:35Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471066,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:14:39Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471107,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:15:14Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477471123,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:15:26Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477471131,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:15:32Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477471171,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:15:49Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471181,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:15:53Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471227,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:15Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477471238,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:19Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477471283,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:34Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477471297,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:42Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471299,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:43Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477471300,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:44Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477471305,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:16:46Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477471311,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:16:49Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477471313,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:16:50Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477471325,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:16:58Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477471346,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:17:09Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477471460,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:18:30Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477471509,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:18:54Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426182,
+    "id": 629969633,
+    "start_time": "2025-12-13T04:18:54Z",
+    "end_time": "2025-12-13T04:21:37Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "HD"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475347,
+     "difficulty_rating": 8.64228,
+     "id": 5426182,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "graveyard",
+     "total_length": 153,
+     "user_id": 3072921,
+     "version": "Effulgence (OWC Ver.)",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "BlackY",
+      "artist_unicode": "BlackY",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475347/covers/cover.jpg?1767562271",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475347/covers/cover@2x.jpg?1767562271",
+       "card": "https://assets.ppy.sh/beatmaps/2475347/covers/card.jpg?1767562271",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475347/covers/card@2x.jpg?1767562271",
+       "list": "https://assets.ppy.sh/beatmaps/2475347/covers/list.jpg?1767562271",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475347/covers/list@2x.jpg?1767562271",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475347/covers/slimcover.jpg?1767562271",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475347/covers/slimcover@2x.jpg?1767562271"
+      },
+      "creator": "Callionet",
+      "favourite_count": 34,
+      "genre_id": 10,
+      "hype": null,
+      "id": 2475347,
+      "language_id": 5,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 6689,
+      "preview_url": "https://b.ppy.sh/preview/2475347.mp3",
+      "source": "osu! World Cup 2025",
+      "spotlight": false,
+      "status": "graveyard",
+      "title": "PANAGIA",
+      "title_unicode": "PAИAGIA",
+      "track_id": 11439,
+      "user_id": 3072921,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 13,
+       "great": 1109,
+       "ok": 33,
+       "meh": 7
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10634348,
+      "accuracy": 0.964859437751004,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 370204,
+      "max_combo": 423,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 370204,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 14,
+       "great": 1104,
+       "ok": 37,
+       "meh": 7
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9617039586919105,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 424400,
+      "max_combo": 634,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 424400,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 25,
+       "great": 1101,
+       "ok": 22,
+       "meh": 14
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7959945,
+      "accuracy": 0.9558232931726908,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 291379,
+      "max_combo": 242,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 291379,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 1136,
+       "ok": 18,
+       "meh": 3
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9832185886402753,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 524114,
+      "max_combo": 681,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 524114,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 6,
+       "great": 1107,
+       "ok": 46,
+       "meh": 3
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9662937464142284,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 763565,
+      "max_combo": 1257,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 763565,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 19,
+       "great": 1106,
+       "ok": 25,
+       "meh": 12
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9606999426276535,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 325951,
+      "max_combo": 326,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 325951,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 34,
+       "great": 1077,
+       "ok": 37,
+       "meh": 14
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9394721744119334,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 268071,
+      "max_combo": 354,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 268071,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 28,
+       "great": 1068,
+       "ok": 50,
+       "meh": 16
+      },
+      "beatmap_id": 5426182,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9357429718875502,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:18:54Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 270361,
+      "max_combo": 321,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 270361,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477471788,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:21:49Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477471799,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:21:56Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477471808,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:22:01Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477471812,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:06Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477471836,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:22:19Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477471854,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:29Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477471859,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:33Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477471866,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:39Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477471877,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:44Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477471878,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:22:44Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477471879,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:44Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477471892,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:22:54Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477471910,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:23:09Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477471969,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:23:58Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477471970,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:23:59Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477471973,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:24:02Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477472099,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:07Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477472112,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:18Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477472115,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:19Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477472120,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:25:20Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477472128,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:23Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477472133,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:25Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477472138,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:25:29Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477472139,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:29Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477472146,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:30Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477472149,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:31Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477472155,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:25:33Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477472156,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:25:35Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477472188,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:26:00Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426228,
+    "id": 629969832,
+    "start_time": "2025-12-13T04:26:00Z",
+    "end_time": "2025-12-13T04:30:10Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "DT"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475370,
+     "difficulty_rating": 6.08388,
+     "id": 5426228,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 361,
+     "user_id": 6070370,
+     "version": "dual tone",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "Aiobahn",
+      "artist_unicode": "Aiobahn",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475370/covers/cover.jpg?1765746764",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475370/covers/cover@2x.jpg?1765746764",
+       "card": "https://assets.ppy.sh/beatmaps/2475370/covers/card.jpg?1765746764",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475370/covers/card@2x.jpg?1765746764",
+       "list": "https://assets.ppy.sh/beatmaps/2475370/covers/list.jpg?1765746764",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475370/covers/list@2x.jpg?1765746764",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475370/covers/slimcover.jpg?1765746764",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475370/covers/slimcover@2x.jpg?1765746764"
+      },
+      "creator": "Lince Cosmico",
+      "favourite_count": 404,
+      "genre_id": 10,
+      "hype": null,
+      "id": 2475370,
+      "language_id": 3,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 34534,
+      "preview_url": "https://b.ppy.sh/preview/2475370.mp3",
+      "source": "",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "resonance feat. KOCHO (KARUT Remix)",
+      "title_unicode": "resonance feat. KOCHO (KARUT Remix)",
+      "track_id": 6183,
+      "user_id": 6070370,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 11,
+       "great": 1676,
+       "ok": 69,
+       "meh": 8
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9639077853363568,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 479211,
+      "max_combo": 911,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 479211,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 13,
+       "great": 1685,
+       "ok": 56,
+       "meh": 10
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9667422524565382,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 430141,
+      "max_combo": 996,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 430141,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 9,
+       "great": 1660,
+       "ok": 86,
+       "meh": 9
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4108547,
+      "accuracy": 0.9581443688586546,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 408125,
+      "max_combo": 919,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 408125,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 1,
+       "great": 1698,
+       "ok": 61,
+       "meh": 4
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9744897959183674,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 508715,
+      "max_combo": 925,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 508715,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 18,
+       "great": 1646,
+       "ok": 76,
+       "meh": 24
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9497354497354498,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 304053,
+      "max_combo": 485,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 304053,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "great": 1717,
+       "ok": 44,
+       "meh": 3
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "S",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9819538926681783,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 759825,
+      "max_combo": 1733,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 759825,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 15,
+       "great": 1686,
+       "ok": 55,
+       "meh": 8
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.966931216931217,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 420021,
+      "max_combo": 728,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 420021,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 12,
+       "great": 1669,
+       "ok": 71,
+       "meh": 12
+      },
+      "beatmap_id": 5426228,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9606953892668179,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:26:00Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 387277,
+      "max_combo": 587,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 387277,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477472573,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:30:32Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477472574,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:30:32Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477472590,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:30:42Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477472596,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:30:49Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477472597,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:30:50Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477472606,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:30:54Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477472613,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:30:57Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477472617,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:30:59Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477472644,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:31:15Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477472677,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:31:32Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477472792,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:45Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477472814,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:52Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477472819,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:54Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477472820,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:54Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477472821,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:54Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477472829,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:57Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477472830,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:32:57Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477472831,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:32:58Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477472841,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:33:00Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477472879,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:33:10Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477472915,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:33:24Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426197,
+    "id": 629970039,
+    "start_time": "2025-12-13T04:33:24Z",
+    "end_time": "2025-12-13T04:37:11Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "HR"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475358,
+     "difficulty_rating": 7.97604,
+     "id": 5426197,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "graveyard",
+     "total_length": 208,
+     "user_id": 8501291,
+     "version": "Punishment",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "tuki.",
+      "artist_unicode": "tuki.",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475358/covers/cover.jpg?1767560491",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475358/covers/cover@2x.jpg?1767560491",
+       "card": "https://assets.ppy.sh/beatmaps/2475358/covers/card.jpg?1767560491",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475358/covers/card@2x.jpg?1767560491",
+       "list": "https://assets.ppy.sh/beatmaps/2475358/covers/list.jpg?1767560491",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475358/covers/list@2x.jpg?1767560491",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475358/covers/slimcover.jpg?1767560491",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475358/covers/slimcover@2x.jpg?1767560491"
+      },
+      "creator": "iljaaz",
+      "favourite_count": 109,
+      "genre_id": 1,
+      "hype": null,
+      "id": 2475358,
+      "language_id": 1,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 21682,
+      "preview_url": "https://b.ppy.sh/preview/2475358.mp3",
+      "source": "",
+      "spotlight": false,
+      "status": "graveyard",
+      "title": "Guilty",
+      "title_unicode": "Guilty",
+      "track_id": null,
+      "user_id": 8501291,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 3,
+       "great": 1252,
+       "ok": 28,
+       "meh": 5
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9799430641821946,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 431851,
+      "max_combo": 469,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 431851,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 6,
+       "great": 1256,
+       "ok": 15,
+       "meh": 11
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9804606625258799,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 432203,
+      "max_combo": 651,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 432203,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 8,
+       "great": 1253,
+       "ok": 15,
+       "meh": 12
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9782608695652174,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 402425,
+      "max_combo": 582,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 402425,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 11,
+       "great": 1244,
+       "ok": 25,
+       "meh": 8
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4108547,
+      "accuracy": 0.973343685300207,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 383063,
+      "max_combo": 454,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 383063,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 1232,
+       "ok": 34,
+       "meh": 12
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9668737060041408,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 333743,
+      "max_combo": 504,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 333743,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 18,
+       "great": 1219,
+       "ok": 34,
+       "meh": 17
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.957427536231884,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 297221,
+      "max_combo": 357,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 297221,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 4,
+       "great": 1249,
+       "ok": 30,
+       "meh": 5
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9781314699792961,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 518086,
+      "max_combo": 1026,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 518086,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 1246,
+       "ok": 29,
+       "meh": 8
+      },
+      "beatmap_id": 5426197,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9759316770186336,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:33:24Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 401331,
+      "max_combo": 467,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 401331,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477473331,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:37:41Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477473333,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:42Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477473334,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:42Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477473345,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:47Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477473353,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:52Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477473360,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:37:54Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477473362,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:55Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477473363,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:56Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477473369,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:58Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477473372,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:37:59Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477473382,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:38:02Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477473395,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:38:08Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477473484,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:07Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477473487,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:39:09Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477473513,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:25Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477473526,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:33Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477473536,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:45Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477473538,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:46Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477473539,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:39:47Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477473543,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:48Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477473544,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:49Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477473547,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:49Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477473558,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:39:56Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477473564,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:39:56Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477473599,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:40:12Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 794750,
+    "id": 629970235,
+    "start_time": "2025-12-13T04:40:12Z",
+    "end_time": "2025-12-13T04:43:44Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "DT"
+    ],
+    "beatmap": {
+     "beatmapset_id": 361790,
+     "difficulty_rating": 6.1789,
+     "id": 794750,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 303,
+     "user_id": 4785223,
+     "version": "Marvel",
+     "beatmapset": {
+      "anime_cover": true,
+      "artist": "fhana",
+      "artist_unicode": "fhána",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/361790/covers/cover.jpg?1622094616",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/361790/covers/cover@2x.jpg?1622094616",
+       "card": "https://assets.ppy.sh/beatmaps/361790/covers/card.jpg?1622094616",
+       "card@2x": "https://assets.ppy.sh/beatmaps/361790/covers/card@2x.jpg?1622094616",
+       "list": "https://assets.ppy.sh/beatmaps/361790/covers/list.jpg?1622094616",
+       "list@2x": "https://assets.ppy.sh/beatmaps/361790/covers/list@2x.jpg?1622094616",
+       "slimcover": "https://assets.ppy.sh/beatmaps/361790/covers/slimcover.jpg?1622094616",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/361790/covers/slimcover@2x.jpg?1622094616"
+      },
+      "creator": "sukiNathan",
+      "favourite_count": 643,
+      "genre_id": 3,
+      "hype": null,
+      "id": 361790,
+      "language_id": 3,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 1270104,
+      "preview_url": "https://b.ppy.sh/preview/361790.mp3",
+      "source": "Fate/kaleid liner プリズマイリヤ ツヴァイ ヘルツ！",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "Wonder Stella",
+      "title_unicode": "ワンダーステラ",
+      "track_id": null,
+      "user_id": 4785223,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 8,
+       "great": 1272,
+       "ok": 23,
+       "meh": 2
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9808429118773946,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 474571,
+      "max_combo": 482,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 474571,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 18,
+       "great": 1268,
+       "ok": 13,
+       "meh": 6
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9757343550446999,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 471472,
+      "max_combo": 510,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 471472,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 11,
+       "great": 1262,
+       "ok": 31,
+       "meh": 1
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.975095785440613,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 433905,
+      "max_combo": 601,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 433905,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 9,
+       "great": 1279,
+       "ok": 14,
+       "meh": 3
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9840357598978289,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 469423,
+      "max_combo": 430,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 469423,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 2,
+       "great": 1286,
+       "ok": 16,
+       "meh": 1
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9896551724137931,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 676634,
+      "max_combo": 930,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 676634,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 12,
+       "great": 1276,
+       "ok": 13,
+       "meh": 4
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9816091954022989,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 455351,
+      "max_combo": 527,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 455351,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 18,
+       "great": 1215,
+       "ok": 68,
+       "meh": 4
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9489144316730523,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 586229,
+      "max_combo": 1135,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 586229,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 25,
+       "great": 1252,
+       "ok": 24,
+       "meh": 4
+      },
+      "beatmap_id": 794750,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9660280970625799,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:40:12Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 499643,
+      "max_combo": 757,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 499643,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477473964,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:43:58Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477473967,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:43:59Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477473968,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:00Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477473988,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:44:16Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477473990,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:18Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477474004,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:24Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477474007,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:25Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477474012,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:27Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477474020,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:30Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477474065,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:44:51Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477474154,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:45:45Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477474168,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:45:51Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477474170,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:45:52Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477474201,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:46:07Z",
+   "user_id": 8181420
+  },
+  {
+   "id": 2477474217,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:46:12Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477474222,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:46:13Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477474223,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:46:13Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477474225,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:46:14Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477474228,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:46:15Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477474230,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:46:15Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477474275,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:46:46Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426187,
+    "id": 629970432,
+    "start_time": "2025-12-13T04:46:46Z",
+    "end_time": "2025-12-13T04:50:33Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "HR"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475349,
+     "difficulty_rating": 6.98438,
+     "id": 5426187,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 215,
+     "user_id": 6641784,
+     "version": "MYSTERMINAL PYTHESIS",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "METAROOM",
+      "artist_unicode": "METAROOM",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475349/covers/cover.jpg?1781149576",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475349/covers/cover@2x.jpg?1781149576",
+       "card": "https://assets.ppy.sh/beatmaps/2475349/covers/card.jpg?1781149576",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475349/covers/card@2x.jpg?1781149576",
+       "list": "https://assets.ppy.sh/beatmaps/2475349/covers/list.jpg?1781149576",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475349/covers/list@2x.jpg?1781149576",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475349/covers/slimcover.jpg?1781149576",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475349/covers/slimcover@2x.jpg?1781149576"
+      },
+      "creator": "Pyo",
+      "favourite_count": 204,
+      "genre_id": 10,
+      "hype": null,
+      "id": 2475349,
+      "language_id": 5,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 27615,
+      "preview_url": "https://b.ppy.sh/preview/2475349.mp3",
+      "source": "",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "EMBRYOGLYPH",
+      "title_unicode": "EMBRYOGLYPH",
+      "track_id": null,
+      "user_id": 6641784,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 2,
+       "great": 955,
+       "ok": 45,
+       "meh": 6
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9632936507936508,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 457271,
+      "max_combo": 728,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 457271,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 2,
+       "great": 941,
+       "ok": 60,
+       "meh": 5
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9541997354497355,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 403943,
+      "max_combo": 623,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 403943,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 6,
+       "great": 937,
+       "ok": 62,
+       "meh": 3
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4830687,
+      "accuracy": 0.9505621693121693,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 361405,
+      "max_combo": 550,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 361405,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 9,
+       "great": 969,
+       "ok": 20,
+       "meh": 10
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9695767195767195,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 433468,
+      "max_combo": 750,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 433468,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 935,
+       "ok": 62,
+       "meh": 6
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9490740740740741,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 413765,
+      "max_combo": 704,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 413765,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 15,
+       "great": 935,
+       "ok": 49,
+       "meh": 9
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9452711640211641,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 328743,
+      "max_combo": 593,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 328743,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 22,
+       "great": 879,
+       "ok": 77,
+       "meh": 30
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "B",
+      "type": "legacy_match_score",
+      "user_id": 8181420,
+      "accuracy": 0.90244708994709,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 179153,
+      "max_combo": 316,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 179153,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 1,
+       "great": 974,
+       "ok": 27,
+       "meh": 6
+      },
+      "beatmap_id": 5426187,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9761904761904762,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:46:46Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 485416,
+      "max_combo": 827,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 485416,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477474738,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:50:58Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477474755,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:06Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477474770,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:12Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477474783,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:16Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477474802,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:26Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477474815,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:30Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477474818,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:33Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477474827,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:51:42Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477474852,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:51Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477474854,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:51:51Z",
+   "user_id": 8181420
+  },
+  {
+   "id": 2477474912,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:52:42Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477475000,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:53:43Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477475012,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:53:55Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477475029,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:10Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477475032,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:54:11Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477475033,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:11Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477475036,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:12Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477475039,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:12Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477475040,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:13Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477475044,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:15Z",
+   "user_id": 15429006
+  },
+  {
+   "id": 2477475046,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:16Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477475049,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:54:18Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477475070,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:54:33Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477475074,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:54:35Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477475109,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T04:54:53Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426162,
+    "id": 629970679,
+    "start_time": "2025-12-13T04:54:53Z",
+    "end_time": "2025-12-13T04:58:42Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "HD"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475339,
+     "difficulty_rating": 8.07071,
+     "id": 5426162,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 219,
+     "user_id": 7354729,
+     "version": "M.E.M.O.R.I.A.M.",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "youman",
+      "artist_unicode": "youまん",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475339/covers/cover.jpg?1768887308",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475339/covers/cover@2x.jpg?1768887308",
+       "card": "https://assets.ppy.sh/beatmaps/2475339/covers/card.jpg?1768887308",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475339/covers/card@2x.jpg?1768887308",
+       "list": "https://assets.ppy.sh/beatmaps/2475339/covers/list.jpg?1768887308",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475339/covers/list@2x.jpg?1768887308",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475339/covers/slimcover.jpg?1768887308",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475339/covers/slimcover@2x.jpg?1768887308"
+      },
+      "creator": "Petal",
+      "favourite_count": 737,
+      "genre_id": 5,
+      "hype": null,
+      "id": 2475339,
+      "language_id": 3,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 240156,
+      "preview_url": "https://b.ppy.sh/preview/2475339.mp3",
+      "source": "",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "R.I.P.",
+      "title_unicode": "アーライピー",
+      "track_id": null,
+      "user_id": 7354729,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 3,
+       "great": 1289,
+       "ok": 10,
+       "meh": 1
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9919416730621642,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 497696,
+      "max_combo": 593,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 497696,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 6,
+       "great": 1289,
+       "ok": 7,
+       "meh": 1
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.991174213353799,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 562956,
+      "max_combo": 980,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 562956,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 9,
+       "great": 1263,
+       "ok": 30,
+       "meh": 1
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9771041187004349,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 447566,
+      "max_combo": 745,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 447566,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 4,
+       "great": 1253,
+       "ok": 44,
+       "meh": 2
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10634348,
+      "accuracy": 0.9731389102072141,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 435881,
+      "max_combo": 674,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 435881,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 2,
+       "great": 1290,
+       "ok": 10,
+       "meh": 1
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9927091327705295,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 719589,
+      "max_combo": 1209,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 719589,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 9,
+       "great": 1261,
+       "ok": 30,
+       "meh": 3
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9758250191864927,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 404999,
+      "max_combo": 572,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 404999,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 13,
+       "great": 1245,
+       "ok": 42,
+       "meh": 3
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 15429006,
+      "accuracy": 0.966615502686109,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 504336,
+      "max_combo": 1036,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 504336,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 4,
+       "great": 1269,
+       "ok": 29,
+       "meh": 1
+      },
+      "beatmap_id": 5426162,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9814530570478384,
+      "build_id": null,
+      "ended_at": "2025-12-13T04:54:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 474268,
+      "max_combo": 662,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 474268,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477475512,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:06Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477475518,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:09Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477475549,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:59:24Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477475550,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:24Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477475551,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:24Z",
+   "user_id": 15429006
+  },
+  {
+   "id": 2477475570,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:32Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477475575,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:33Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477475576,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T04:59:33Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477475586,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T04:59:38Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477475694,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:00:46Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477475695,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:00:47Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477475706,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:00:55Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477475711,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:00:56Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477475720,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:01:02Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477475738,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:01:08Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477475740,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:01:09Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477475746,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:01:14Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477475749,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:01:15Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477475753,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:01:16Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477475756,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:01:18Z",
+   "user_id": 15429006
+  },
+  {
+   "id": 2477475757,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:01:18Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477475777,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:01:34Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477475806,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T05:01:53Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5425907,
+    "id": 629970892,
+    "start_time": "2025-12-13T05:01:53Z",
+    "end_time": "2025-12-13T05:04:54Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [],
+    "beatmap": {
+     "beatmapset_id": 2475212,
+     "difficulty_rating": 7.82246,
+     "id": 5425907,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "graveyard",
+     "total_length": 170,
+     "user_id": 2845904,
+     "version": "Perfect Maid",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "beatMARIO",
+      "artist_unicode": "ビートまりお",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475212/covers/cover.jpg?1767619833",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475212/covers/cover@2x.jpg?1767619833",
+       "card": "https://assets.ppy.sh/beatmaps/2475212/covers/card.jpg?1767619833",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475212/covers/card@2x.jpg?1767619833",
+       "list": "https://assets.ppy.sh/beatmaps/2475212/covers/list.jpg?1767619833",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475212/covers/list@2x.jpg?1767619833",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475212/covers/slimcover.jpg?1767619833",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475212/covers/slimcover@2x.jpg?1767619833"
+      },
+      "creator": "dectopia",
+      "favourite_count": 33,
+      "genre_id": 2,
+      "hype": null,
+      "id": 2475212,
+      "language_id": 5,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 17681,
+      "preview_url": "https://b.ppy.sh/preview/2475212.mp3",
+      "source": "東方花映塚　〜 Phantasmagoria of Flower View.",
+      "spotlight": false,
+      "status": "graveyard",
+      "title": "Night of Knights",
+      "title_unicode": "ナイト・オブ・ナイツ",
+      "track_id": null,
+      "user_id": 2845904,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 19,
+       "great": 1122,
+       "ok": 4,
+       "meh": 2
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.97965707643127,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 384665,
+      "max_combo": 244,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 384665,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 2,
+       "great": 1134,
+       "ok": 8,
+       "meh": 3
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4830687,
+      "accuracy": 0.9914269107817495,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 604350,
+      "max_combo": 769,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 604350,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 14,
+       "great": 1105,
+       "ok": 17,
+       "meh": 11
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10634348,
+      "accuracy": 0.9699215344376635,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 335696,
+      "max_combo": 263,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 335696,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 7,
+       "great": 1131,
+       "ok": 6,
+       "meh": 3
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9882301656495205,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 548089,
+      "max_combo": 624,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 548089,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 4,
+       "great": 1130,
+       "ok": 11,
+       "meh": 2
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.988666085440279,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 529276,
+      "max_combo": 666,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 529276,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 45,
+       "great": 1066,
+       "ok": 25,
+       "meh": 11
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9382446963092125,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 235652,
+      "max_combo": 174,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 235652,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 50,
+       "great": 1050,
+       "ok": 30,
+       "meh": 17
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 15429006,
+      "accuracy": 0.9266201685556524,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 195498,
+      "max_combo": 134,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 195498,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 1126,
+       "ok": 8,
+       "meh": 3
+      },
+      "beatmap_id": 5425907,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9844521941296135,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:01:53Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 391281,
+      "max_combo": 368,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 391281,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477476130,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:05:03Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477476138,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:09Z",
+   "user_id": 15429006
+  },
+  {
+   "id": 2477476144,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:12Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477476147,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:14Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477476166,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:23Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477476173,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:26Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477476178,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:27Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477476185,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:05:32Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477476210,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:05:46Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477476235,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:06:06Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477476239,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:06:09Z",
+   "user_id": 10634348
+  },
+  {
+   "id": 2477476349,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:07:15Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477476388,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:07:43Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477476434,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:08Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477476440,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:12Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477476448,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:16Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477476466,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:30Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477476476,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:33Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477476481,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:08:35Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477476489,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:39Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477476490,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:08:40Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477476498,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:08:44Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477476546,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T05:09:06Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426127,
+    "id": 629971085,
+    "start_time": "2025-12-13T05:09:06Z",
+    "end_time": "2025-12-13T05:12:38Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475322,
+     "difficulty_rating": 8.40001,
+     "id": 5426127,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "wip",
+     "total_length": 200,
+     "user_id": 6381153,
+     "version": "404 EDEN",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "STARKILL",
+      "artist_unicode": "STARKILL",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475322/covers/cover.jpg?1795046179",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475322/covers/cover@2x.jpg?1795046179",
+       "card": "https://assets.ppy.sh/beatmaps/2475322/covers/card.jpg?1795046179",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475322/covers/card@2x.jpg?1795046179",
+       "list": "https://assets.ppy.sh/beatmaps/2475322/covers/list.jpg?1795046179",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475322/covers/list@2x.jpg?1795046179",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475322/covers/slimcover.jpg?1795046179",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475322/covers/slimcover@2x.jpg?1795046179"
+      },
+      "creator": "ItsWinter",
+      "favourite_count": 102,
+      "genre_id": 11,
+      "hype": {
+       "current": 20,
+       "required": 5
+      },
+      "id": 2475322,
+      "language_id": 2,
+      "nsfw": true,
+      "offset": 0,
+      "play_count": 17729,
+      "preview_url": "https://b.ppy.sh/preview/2475322.mp3",
+      "source": "",
+      "spotlight": false,
+      "status": "wip",
+      "title": "Be Dead or Die",
+      "title_unicode": "Be Dead or Die",
+      "track_id": null,
+      "user_id": 6381153,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 29,
+       "great": 1682,
+       "ok": 49,
+       "meh": 3
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9636037058044999,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 445152,
+      "max_combo": 1047,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 445152,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 33,
+       "great": 1681,
+       "ok": 42,
+       "meh": 7
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9620911325392324,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 412039,
+      "max_combo": 769,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 412039,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 37,
+       "great": 1653,
+       "ok": 63,
+       "meh": 10
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4108547,
+      "accuracy": 0.9504632255624882,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 459333,
+      "max_combo": 1186,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 459333,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 32,
+       "great": 1690,
+       "ok": 37,
+       "meh": 4
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9659671015314805,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 466489,
+      "max_combo": 1048,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 466489,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 33,
+       "great": 1676,
+       "ok": 46,
+       "meh": 8
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9601058801285687,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 316530,
+      "max_combo": 584,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 316530,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 52,
+       "great": 1656,
+       "ok": 51,
+       "meh": 4
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9493287956135376,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 322802,
+      "max_combo": 658,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 322802,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "great": 1747,
+       "ok": 16
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "S",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9939497069389298,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 979393,
+      "max_combo": 2073,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 979393,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 2,
+       "great": 1744,
+       "ok": 15,
+       "meh": 2
+      },
+      "beatmap_id": 5426127,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9922480620155039,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:09:06Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 523152,
+      "max_combo": 781,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 523152,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477476866,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:12:55Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477476896,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:13:11Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477476899,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:13:16Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477476922,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:13:26Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477476950,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:13:45Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477476961,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:13:56Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477476971,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:14:02Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477476997,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:14:28Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477477010,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:14:34Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477477012,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:14:36Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477477017,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:14:39Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477477022,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:14:40Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477477035,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:14:45Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477477049,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:14:54Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477477133,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:15:46Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477477158,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:16:00Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477477192,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:16:24Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477477196,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:16:26Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477477198,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:16:26Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477477203,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:16:28Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477477204,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:16:29Z",
+   "user_id": 15429006
+  },
+  {
+   "id": 2477477209,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:16:31Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477477220,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:16:37Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477477224,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:16:41Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477477251,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T05:16:55Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426056,
+    "id": 629971295,
+    "start_time": "2025-12-13T05:16:55Z",
+    "end_time": "2025-12-13T05:21:26Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [],
+    "beatmap": {
+     "beatmapset_id": 2475283,
+     "difficulty_rating": 8.45277,
+     "id": 5426056,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 262,
+     "user_id": 3545323,
+     "version": "Chaos Collab!!",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "DJ SHARPNEL",
+      "artist_unicode": "DJ SHARPNEL",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475283/covers/cover.jpg?1779045074",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475283/covers/cover@2x.jpg?1779045074",
+       "card": "https://assets.ppy.sh/beatmaps/2475283/covers/card.jpg?1779045074",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475283/covers/card@2x.jpg?1779045074",
+       "list": "https://assets.ppy.sh/beatmaps/2475283/covers/list.jpg?1779045074",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475283/covers/list@2x.jpg?1779045074",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475283/covers/slimcover.jpg?1779045074",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475283/covers/slimcover@2x.jpg?1779045074"
+      },
+      "creator": "alden",
+      "favourite_count": 1080,
+      "genre_id": 10,
+      "hype": null,
+      "id": 2475283,
+      "language_id": 3,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 321743,
+      "preview_url": "https://b.ppy.sh/preview/2475283.mp3",
+      "source": "えむえむっ！",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "Mmmmmmm",
+      "title_unicode": "Mmmmmmm",
+      "track_id": null,
+      "user_id": 3545323,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 1620,
+       "ok": 15,
+       "meh": 15
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9804216867469879,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 374014,
+      "max_combo": 653,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 374014,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 24,
+       "great": 1596,
+       "ok": 22,
+       "meh": 18
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9676706827309237,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 323743,
+      "max_combo": 617,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 323743,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 9,
+       "great": 1631,
+       "ok": 10,
+       "meh": 10
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9855421686746988,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 391330,
+      "max_combo": 617,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 391330,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 1624,
+       "ok": 25,
+       "meh": 6
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4830687,
+      "accuracy": 0.9839357429718876,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 401583,
+      "max_combo": 919,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 401583,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HR"
+       }
+      ],
+      "statistics": {
+       "miss": 25,
+       "great": 1581,
+       "ok": 40,
+       "meh": 14
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9618473895582329,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 287620,
+      "max_combo": 439,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 287620,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 7,
+       "great": 1599,
+       "ok": 46,
+       "meh": 8
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9732931726907631,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 324758,
+      "max_combo": 485,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 324758,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 1615,
+       "ok": 25,
+       "meh": 10
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 15429006,
+      "accuracy": 0.9789156626506024,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 409362,
+      "max_combo": 857,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 409362,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 1633,
+       "ok": 19,
+       "meh": 3
+      },
+      "beatmap_id": 5426056,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.98785140562249,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:16:55Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 453686,
+      "max_combo": 878,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 453686,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477477700,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:21:44Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477477726,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:21:57Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477477727,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:21:57Z",
+   "user_id": 4830687
+  },
+  {
+   "id": 2477477729,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:21:58Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477477740,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:22:05Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477477744,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:22:08Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477477756,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:22:12Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477477758,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:22:16Z",
+   "user_id": 15429006
+  },
+  {
+   "id": 2477477775,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:22:34Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477477792,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:22:41Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477477906,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:23:55Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477477928,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:24:08Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477477939,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:24:20Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477477949,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:24:28Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477477953,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:24:33Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477477955,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:24:35Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477478007,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:25:09Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477478024,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:25:19Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477478025,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:25:19Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477478056,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:25:40Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477478067,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:25:44Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477478076,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:25:50Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477478093,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:04Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477478125,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:26:21Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477478135,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:27Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477478136,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:27Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477478144,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:33Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477478146,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:34Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477478147,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:34Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477478149,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:35Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477478150,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:35Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477478151,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:26:36Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477478156,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:26:42Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477478157,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:26:42Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477478181,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T05:27:01Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 422762,
+    "id": 629971565,
+    "start_time": "2025-12-13T05:27:01Z",
+    "end_time": "2025-12-13T05:29:31Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF",
+     "DT"
+    ],
+    "beatmap": {
+     "beatmapset_id": 175241,
+     "difficulty_rating": 6.08072,
+     "id": 422762,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 211,
+     "user_id": 787542,
+     "version": "Insane",
+     "beatmapset": {
+      "anime_cover": true,
+      "artist": "airportexpress feat.Itsuneko",
+      "artist_unicode": "airportexpress feat.伍猫",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/175241/covers/cover.jpg?1650622477",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/175241/covers/cover@2x.jpg?1650622477",
+       "card": "https://assets.ppy.sh/beatmaps/175241/covers/card.jpg?1650622477",
+       "card@2x": "https://assets.ppy.sh/beatmaps/175241/covers/card@2x.jpg?1650622477",
+       "list": "https://assets.ppy.sh/beatmaps/175241/covers/list.jpg?1650622477",
+       "list@2x": "https://assets.ppy.sh/beatmaps/175241/covers/list@2x.jpg?1650622477",
+       "slimcover": "https://assets.ppy.sh/beatmaps/175241/covers/slimcover.jpg?1650622477",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/175241/covers/slimcover@2x.jpg?1650622477"
+      },
+      "creator": "Chloe",
+      "favourite_count": 480,
+      "genre_id": 3,
+      "hype": null,
+      "id": 175241,
+      "language_id": 3,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 654305,
+      "preview_url": "https://b.ppy.sh/preview/175241.mp3",
+      "source": "神さまのいない日曜日",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "BIRTH",
+      "title_unicode": "BIRTH",
+      "track_id": null,
+      "user_id": 787542,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 974,
+       "ok": 64,
+       "meh": 7
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.949047619047619,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 405683,
+      "max_combo": 463,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 405683,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 966,
+       "ok": 68,
+       "meh": 6
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9425396825396826,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 504224,
+      "max_combo": 766,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 504224,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 21,
+       "great": 921,
+       "ok": 97,
+       "meh": 11
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "B",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9096825396825396,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 275515,
+      "max_combo": 321,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 275515,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 3,
+       "great": 981,
+       "ok": 64,
+       "meh": 2
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4108547,
+      "accuracy": 0.954920634920635,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 578134,
+      "max_combo": 833,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 578134,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 14,
+       "great": 930,
+       "ok": 95,
+       "meh": 11
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "B",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9176190476190477,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 343255,
+      "max_combo": 472,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 343255,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 18,
+       "great": 919,
+       "ok": 95,
+       "meh": 18
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "B",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9082539682539682,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 348261,
+      "max_combo": 464,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 348261,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 5,
+       "great": 1015,
+       "ok": 26,
+       "meh": 4
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9755555555555555,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 493743,
+      "max_combo": 405,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 493743,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "DT"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 1009,
+       "ok": 20,
+       "meh": 11
+      },
+      "beatmap_id": 422762,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 17235399,
+      "accuracy": 0.969047619047619,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:27:01Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 441904,
+      "max_combo": 397,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 441904,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477478435,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:29:42Z",
+   "user_id": 17235399
+  },
+  {
+   "id": 2477478444,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:29:48Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477478457,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:29:56Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477478461,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:29:57Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477478469,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:30:05Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477478470,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:30:06Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477478520,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:30:45Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477478581,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:31:24Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477478585,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:31:27Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477478587,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:31:28Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477478596,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:31:31Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477478600,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:31:33Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477478655,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:32:05Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477478670,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:32:11Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477478768,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:33:09Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477478770,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:33:09Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477478782,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:33:17Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477478785,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:33:19Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477478787,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:33:20Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477478789,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:33:21Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477478791,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:33:22Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477478792,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:33:23Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477478833,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T05:33:49Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426137,
+    "id": 629971788,
+    "start_time": "2025-12-13T05:33:49Z",
+    "end_time": "2025-12-13T05:38:14Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [
+     "NF"
+    ],
+    "beatmap": {
+     "beatmapset_id": 2475329,
+     "difficulty_rating": 8.7015,
+     "id": 5426137,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 254,
+     "user_id": 11106929,
+     "version": "Stray",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "Cansol",
+      "artist_unicode": "Cansol",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475329/covers/cover.jpg?1766870552",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475329/covers/cover@2x.jpg?1766870552",
+       "card": "https://assets.ppy.sh/beatmaps/2475329/covers/card.jpg?1766870552",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475329/covers/card@2x.jpg?1766870552",
+       "list": "https://assets.ppy.sh/beatmaps/2475329/covers/list.jpg?1766870552",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475329/covers/list@2x.jpg?1766870552",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475329/covers/slimcover.jpg?1766870552",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475329/covers/slimcover@2x.jpg?1766870552"
+      },
+      "creator": "Wispy",
+      "favourite_count": 667,
+      "genre_id": 14,
+      "hype": null,
+      "id": 2475329,
+      "language_id": 5,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 168579,
+      "preview_url": "https://b.ppy.sh/preview/2475329.mp3",
+      "source": "osu! World Cup 2025",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "Out of Place",
+      "title_unicode": "Out of Place",
+      "track_id": 11438,
+      "user_id": 11106929,
+      "video": false
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 23,
+       "great": 1699,
+       "ok": 58,
+       "meh": 5
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9631185807656396,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 313845,
+      "max_combo": 613,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 313845,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 24,
+       "great": 1689,
+       "ok": 63,
+       "meh": 9
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 5645231,
+      "accuracy": 0.9588235294117647,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 388146,
+      "max_combo": 1194,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 388146,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 24,
+       "great": 1654,
+       "ok": 97,
+       "meh": 10
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9456582633053221,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 338599,
+      "max_combo": 849,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 338599,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 19,
+       "great": 1687,
+       "ok": 64,
+       "meh": 15
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9584500466853408,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 289739,
+      "max_combo": 573,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 289739,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 37,
+       "great": 1620,
+       "ok": 118,
+       "meh": 10
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9305322128851541,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 255092,
+      "max_combo": 748,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 255092,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 34,
+       "great": 1662,
+       "ok": 76,
+       "meh": 13
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9464985994397759,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 243169,
+      "max_combo": 426,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 243169,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 16,
+       "great": 1691,
+       "ok": 71,
+       "meh": 7
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9612511671335201,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 368948,
+      "max_combo": 804,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 368948,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 22,
+       "great": 1686,
+       "ok": 68,
+       "meh": 9
+      },
+      "beatmap_id": 5426137,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9580765639589169,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:33:49Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 326265,
+      "max_combo": 867,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 326265,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477479195,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:19Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477479210,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:25Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477479211,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:26Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477479216,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:27Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477479221,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:28Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477479224,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:29Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477479231,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:38:34Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477479335,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:39:27Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477479338,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:39:28Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477479419,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:40:23Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477479421,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:40:24Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477479431,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:40:29Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477479499,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:41:13Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477479509,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:41:20Z",
+   "user_id": 5645231
+  },
+  {
+   "id": 2477479661,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:42:49Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477479685,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:42:56Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477479686,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:42:56Z",
+   "user_id": 4108547
+  },
+  {
+   "id": 2477479689,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:42:57Z",
+   "user_id": 7075211
+  },
+  {
+   "id": 2477479692,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:42:58Z",
+   "user_id": 9938943
+  },
+  {
+   "id": 2477479697,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:42:59Z",
+   "user_id": 7562902
+  },
+  {
+   "id": 2477479703,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:43:01Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477479706,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:43:04Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477479708,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:43:05Z",
+   "user_id": 7813296
+  },
+  {
+   "id": 2477479711,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:43:07Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477479847,
+   "detail": {
+    "type": "other",
+    "text": "OWC2025: (United States) VS (Australia)"
+   },
+   "timestamp": "2025-12-13T05:44:20Z",
+   "user_id": null,
+   "game": {
+    "beatmap_id": 5426254,
+    "id": 629972081,
+    "start_time": "2025-12-13T05:44:20Z",
+    "end_time": "2025-12-13T05:52:12Z",
+    "match_id": 120062857,
+    "mode": "osu",
+    "mode_int": 0,
+    "scoring_type": "scorev2",
+    "team_type": "team-vs",
+    "mods": [],
+    "beatmap": {
+     "beatmapset_id": 2475379,
+     "difficulty_rating": 10.1086,
+     "id": 5426254,
+     "lazer_only": false,
+     "mode": "osu",
+     "status": "ranked",
+     "total_length": 469,
+     "user_id": 5194391,
+     "version": "Melodia Caelestis Immortalis",
+     "beatmapset": {
+      "anime_cover": false,
+      "artist": "Imperial Circus Dead Decadence",
+      "artist_unicode": "Imperial Circus Dead Decadence",
+      "covers": {
+       "cover": "https://assets.ppy.sh/beatmaps/2475379/covers/cover.jpg?1766362846",
+       "cover@2x": "https://assets.ppy.sh/beatmaps/2475379/covers/cover@2x.jpg?1766362846",
+       "card": "https://assets.ppy.sh/beatmaps/2475379/covers/card.jpg?1766362846",
+       "card@2x": "https://assets.ppy.sh/beatmaps/2475379/covers/card@2x.jpg?1766362846",
+       "list": "https://assets.ppy.sh/beatmaps/2475379/covers/list.jpg?1766362846",
+       "list@2x": "https://assets.ppy.sh/beatmaps/2475379/covers/list@2x.jpg?1766362846",
+       "slimcover": "https://assets.ppy.sh/beatmaps/2475379/covers/slimcover.jpg?1766362846",
+       "slimcover@2x": "https://assets.ppy.sh/beatmaps/2475379/covers/slimcover@2x.jpg?1766362846"
+      },
+      "creator": "Camo",
+      "favourite_count": 2319,
+      "genre_id": 11,
+      "hype": null,
+      "id": 2475379,
+      "language_id": 3,
+      "nsfw": false,
+      "offset": 0,
+      "play_count": 89904,
+      "preview_url": "https://b.ppy.sh/preview/2475379.mp3",
+      "source": "osu! World Cup 2025",
+      "spotlight": false,
+      "status": "ranked",
+      "title": "Yuuaku no Inori - Anima immortalis est. -",
+      "title_unicode": "黝堊の祈り - Anima immortalis est. -",
+      "track_id": 11649,
+      "user_id": 5194391,
+      "video": true
+     }
+    },
+    "scores": [
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 33,
+       "great": 3251,
+       "ok": 92,
+       "meh": 12
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 4108547,
+      "accuracy": 0.9692050373868556,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 299243,
+      "max_combo": 636,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 299243,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 0,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       },
+       {
+        "acronym": "HD"
+       }
+      ],
+      "statistics": {
+       "miss": 43,
+       "great": 3127,
+       "ok": 202,
+       "meh": 16
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7075211,
+      "accuracy": 0.9436245572609209,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 245041,
+      "max_combo": 570,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 245041,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 1,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 33,
+       "great": 3168,
+       "ok": 172,
+       "meh": 15
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 7813296,
+      "accuracy": 0.9527253049980323,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 264306,
+      "max_combo": 767,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 264306,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 2,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 37,
+       "great": 3103,
+       "ok": 230,
+       "meh": 18
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 10651106,
+      "accuracy": 0.9393939393939394,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 257464,
+      "max_combo": 1014,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 257464,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 3,
+       "team": "red",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 21,
+       "great": 2980,
+       "ok": 368,
+       "meh": 19
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "B",
+      "type": "legacy_match_score",
+      "user_id": 7562902,
+      "accuracy": 0.9167158598976781,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 209742,
+      "max_combo": 979,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 209742,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 4,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 31,
+       "great": 3206,
+       "ok": 139,
+       "meh": 12
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 19851850,
+      "accuracy": 0.9605470287288469,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 272599,
+      "max_combo": 549,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 272599,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 5,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 10,
+       "great": 3175,
+       "ok": 197,
+       "meh": 6
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "A",
+      "type": "legacy_match_score",
+      "user_id": 9938943,
+      "accuracy": 0.9568083431719795,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 288101,
+      "max_combo": 746,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 288101,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 6,
+       "team": "blue",
+       "pass": true
+      }
+     },
+     {
+      "maximum_statistics": {
+       "miss": 0
+      },
+      "mods": [
+       {
+        "acronym": "NF"
+       }
+      ],
+      "statistics": {
+       "miss": 40,
+       "great": 3027,
+       "ok": 295,
+       "meh": 26
+      },
+      "beatmap_id": 5426254,
+      "best_id": null,
+      "id": null,
+      "rank": "B",
+      "type": "legacy_match_score",
+      "user_id": 7341183,
+      "accuracy": 0.9237504919323101,
+      "build_id": null,
+      "ended_at": "2025-12-13T05:44:20Z",
+      "has_replay": false,
+      "is_perfect_combo": false,
+      "legacy_perfect": false,
+      "legacy_score_id": null,
+      "legacy_total_score": 208148,
+      "max_combo": 831,
+      "passed": true,
+      "pp": null,
+      "ruleset_id": 0,
+      "started_at": null,
+      "total_score": 208148,
+      "replay": false,
+      "current_user_attributes": {
+       "pin": null
+      },
+      "match": {
+       "slot": 7,
+       "team": "blue",
+       "pass": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": 2477480525,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:52:29Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477480544,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:52:37Z",
+   "user_id": 19851850
+  },
+  {
+   "id": 2477480547,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:52:38Z",
+   "user_id": 7341183
+  },
+  {
+   "id": 2477480548,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:52:39Z",
+   "user_id": 10651106
+  },
+  {
+   "id": 2477480555,
+   "detail": {
+    "type": "player-joined"
+   },
+   "timestamp": "2025-12-13T05:52:42Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477480575,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:52:48Z",
+   "user_id": 7410343
+  },
+  {
+   "id": 2477480587,
+   "detail": {
+    "type": "player-left"
+   },
+   "timestamp": "2025-12-13T05:52:53Z",
+   "user_id": 7959945
+  },
+  {
+   "id": 2477480660,
+   "detail": {
+    "type": "match-disbanded"
+   },
+   "timestamp": "2025-12-13T05:53:38Z",
+   "user_id": null
+  }
+ ],
+ "users": [
+  {
+   "avatar_url": "https://a.ppy.sh/4108547?1776282131.png",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 4108547,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T06:34:05Z",
+   "pm_friends_only": true,
+   "profile_colour": null,
+   "profile_hue": 272,
+   "username": "WindowLife",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/4830687?1795364470.jpeg",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 4830687,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": true,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T07:16:48Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 30,
+   "username": "BoshyMan741",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/5645231?1795385103.jpeg",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 5645231,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T06:25:53Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "decaten",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7075211?1795370961.jpeg",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 7075211,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": null,
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "tekkito",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7341183?1792406553.png",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 7341183,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T05:39:45Z",
+   "pm_friends_only": true,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "ASecretBox",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7410343?1792404378.png",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 7410343,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T06:08:25Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 226,
+   "username": "Xaver",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7562902?1792410222.png",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 7562902,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T05:49:00Z",
+   "pm_friends_only": true,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "mrekk",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7813296?1795368451.jpeg",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 7813296,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T05:39:45Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 328,
+   "username": "rektygon",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7959945?1776282545.png",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 7959945,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T03:07:27Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "calebshucks",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/9938943?1786517360.jpeg",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 9938943,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": false,
+   "last_visit": "2026-11-15T14:44:31Z",
+   "pm_friends_only": true,
+   "profile_colour": null,
+   "profile_hue": 234,
+   "username": "aknzx",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/10651106?1795368039.jpeg",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 10651106,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T07:01:15Z",
+   "pm_friends_only": true,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "Pezz",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/15429006?1792386126.png",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 15429006,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": null,
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 1,
+   "username": "palr",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/17235399?1792389027.png",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 17235399,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T07:08:37Z",
+   "pm_friends_only": true,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "superi0r",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/19851850?1792385431.jpeg",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 19851850,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": null,
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 109,
+   "username": "cloppit",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/8181420?1790863078.jpeg",
+   "country_code": "AU",
+   "default_group": "default",
+   "id": 8181420,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": null,
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 195,
+   "username": "big snag",
+   "country": {
+    "code": "AU",
+    "name": "Australia"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/10634348?1795367572.jpeg",
+   "country_code": "US",
+   "default_group": "default",
+   "id": 10634348,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": true,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T07:16:51Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": null,
+   "username": "EthantrixV3",
+   "country": {
+    "code": "US",
+    "name": "United States"
+   }
+  },
+  {
+   "avatar_url": "https://a.ppy.sh/7696512?1779768742.png",
+   "country_code": "VN",
+   "default_group": "default",
+   "id": 7696512,
+   "is_active": true,
+   "is_bot": false,
+   "is_deleted": false,
+   "is_online": false,
+   "is_supporter": true,
+   "last_visit": "2026-12-06T05:51:00Z",
+   "pm_friends_only": false,
+   "profile_colour": null,
+   "profile_hue": 287,
+   "username": "Hoaq",
+   "country": {
+    "code": "VN",
+    "name": "Vietnam"
+   }
+  }
+ ],
+ "first_event_id": 2477468815,
+ "latest_event_id": 2477480660,
+ "current_game_id": null
+}
