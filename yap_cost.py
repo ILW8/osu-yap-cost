@@ -83,7 +83,17 @@ def the_yap(transcript_file: str, diarization_file: str, speakers_file: str | No
     :return: (time points in seconds, {caster: cumulative word count at each time point})
     """
     attributed = attribute_speakers(load_transcript(transcript_file), load_diarization(diarization_file))
+    return count_yap(attributed, speakers_file)
 
+
+def load_attributed(segments_file: str) -> list[tuple[float, float, str, str]]:
+    """Loads (start, end, speaker id, text) segments from a model that transcribes and diarizes in one go."""
+    with open(segments_file, "r", encoding="utf-8") as f:
+        return [(s["start"], s["end"], s["speaker"], s["text"]) for s in json.load(f)["segments"]]
+
+
+def count_yap(attributed, speakers_file: str | None = None):
+    """Same as the_yap, for segments that already have a speaker id."""
     speakers_map = {}
     if speakers_file is not None:
         if os.path.isfile(speakers_file):
