@@ -5,8 +5,9 @@ Speaker-attributed transcription with NVIDIA Nemotron 3.5 Transcribe, through a 
 
 The model takes at most one hour per request, so longer audio is cut into overlapping chunks. Speaker tags
 (<spk:0>, <spk:1>...) are per request; they are matched across chunks by which speakers talk at the same time in
-the overlap. Writes <out-dir>/<label>_nemotron.json with {"segments": [{"start", "end", "speaker", "text"}]}
+the overlap. Writes <out-dir>/<label>_nemotron.json with {"segments": [{"start", "end", "speaker", "text", "words"}]}
 (the format yap_cost.load_attributed reads), and keeps each chunk's raw response in <out-dir>/<label>_nemotron_chunks/.
+Chunks whose raw response is already there are not sent again, so re-running only re-stitches them.
 """
 import argparse
 import base64
@@ -84,7 +85,8 @@ def transcribe_chunk(client, audio, start: float, end: float, raw_path: str) -> 
 
 
 def words_to_segments(words, offset: float, max_gap: float = 1.5) -> list[dict]:
-    """Groups consecutive same-speaker words into segments, starting a new one after a pause longer than max_gap."""
+    """Groups consecutive same-speaker words into segments, starting a new one after a pause longer than max_gap.
+    Each segment keeps its words as [start, end, word] in "words"."""
     segments = []
     for w in words:
         digits = re.sub(r"\D", "", str(w.get("speaker")))
@@ -93,8 +95,10 @@ def words_to_segments(words, offset: float, max_gap: float = 1.5) -> list[dict]:
         if segments and segments[-1]["speaker"] == speaker and start - segments[-1]["end"] <= max_gap:
             segments[-1]["end"] = end
             segments[-1]["text"] += " " + w["word"]
+            segments[-1]["words"].append([round(start, 3), round(end, 3), w["word"]])
         else:
-            segments.append({"start": start, "end": end, "speaker": speaker, "text": w["word"]})
+            segments.append({"start": start, "end": end, "speaker": speaker, "text": w["word"],
+                             "words": [[round(start, 3), round(end, 3), w["word"]]]})
     return segments
 
 
@@ -112,6 +116,33 @@ def match_speakers(prev_segments, next_segments, window: tuple[float, float]) ->
             mapping[n_spk] = p_spk
             used.add(p_spk)
     return mapping
+
+
+def stitch(chunks: list[tuple[float, float]], chunk_segments: list[list[dict]]) -> list[dict]:
+    """Joins the chunks' segments into one transcript. Speaker ids of chunk 0 are global; later chunks are
+    mapped onto them via the overlap. Each chunk contributes the words that start between the overlap
+    midpoints around it. The cut is per word, not per segment: a segment that runs across a midpoint is
+    split there, because the next chunk transcribes the words after the midpoint again."""
+    merged = []
+    used_ids = {int(s["speaker"][4:]) for s in chunk_segments[0] if s["speaker"][4:].isdigit()}
+    n_global = max(used_ids, default=-1) + 1
+    for i, segments in enumerate(chunk_segments):
+        if i > 0:
+            mapping = match_speakers(chunk_segments[i - 1], segments, (chunks[i][0], chunks[i - 1][1]))
+            print(f"chunk {i + 1} speakers matched to chunk {i}: {mapping}")
+            for spk in sorted({s["speaker"] for s in segments} - mapping.keys()):
+                mapping[spk] = f"SPK_{n_global:02}"
+                n_global += 1
+            for s in segments:
+                s["speaker"] = mapping[s["speaker"]]
+        lo = (chunks[i][0] + chunks[i - 1][1]) / 2 if i > 0 else -1
+        hi = (chunks[i + 1][0] + chunks[i][1]) / 2 if i + 1 < len(chunks) else math.inf
+        for s in segments:
+            words = [w for w in s["words"] if lo <= w[0] < hi]
+            if words:
+                merged.append({"start": words[0][0], "end": words[-1][1], "speaker": s["speaker"],
+                               "text": " ".join(w[2] for w in words), "words": words})
+    return merged
 
 
 def main():
@@ -154,24 +185,7 @@ def main():
             print(f"  warning: chunk {i} output contains a generation loop")
         chunk_segments.append(words_to_segments(alignment["words"], start))
 
-    # stitch: speaker ids of chunk 0 are global; later chunks are mapped onto them via the overlap,
-    # and each chunk contributes the segments that start between the overlap midpoints around it
-    merged = []
-    used_ids = {int(s["speaker"][4:]) for s in chunk_segments[0] if s["speaker"][4:].isdigit()}
-    n_global = max(used_ids, default=-1) + 1
-    for i, segments in enumerate(chunk_segments):
-        if i > 0:
-            mapping = match_speakers(chunk_segments[i - 1], segments, (chunks[i][0], chunks[i - 1][1]))
-            print(f"chunk {i + 1} speakers matched to chunk {i}: {mapping}")
-            for spk in sorted({s["speaker"] for s in segments} - mapping.keys()):
-                mapping[spk] = f"SPK_{n_global:02}"
-                n_global += 1
-            for s in segments:
-                s["speaker"] = mapping[s["speaker"]]
-        lo = (chunks[i][0] + chunks[i - 1][1]) / 2 if i > 0 else -1
-        hi = (chunks[i + 1][0] + chunks[i][1]) / 2 if i + 1 < len(chunks) else math.inf
-        merged.extend(s for s in segments if lo <= s["start"] < hi)
-
+    merged = stitch(chunks, chunk_segments)
     out_path = os.path.join(args.out_dir, f"{args.label}_nemotron{suffix}.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump({"model": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B", "chunks": chunks, "segments": merged},

@@ -124,6 +124,12 @@ def count_yap(attributed, speakers_file: str | None = None):
         time_points.append(start)
         for caster in casters:
             data_points[caster].append(caster_yappage[caster])
+    # every point holds the totals *after* that line, so add a starting point where everyone is at 0;
+    # otherwise whoever speaks first starts the plot at the length of their first line
+    if time_points:
+        time_points.insert(0, time_points[0])
+        for caster in casters:
+            data_points[caster].insert(0, 0)
 
     print()
     if len(caster_yappage) >= 2:
