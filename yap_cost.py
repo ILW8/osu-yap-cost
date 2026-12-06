@@ -1,102 +1,133 @@
 import json
-from statistics import stdev
+import os
 from collections import defaultdict
+from statistics import mean, stdev
+
 from tabulate import tabulate
 
+# a transcript line is credited to the speaker who talks for the largest part of it,
+# but only if that speaker covers at least this fraction of the line (otherwise it's music, ads, crosstalk...)
+MIN_OVERLAP_FRACTION = 0.3
+SAMPLES_PER_SPEAKER = 8
 
-def the_yap(transcript_file: str, diarization_file: str):
-    with open(transcript_file, "r") as infile:
-        transcription_output = json.load(infile)
-    transcript = transcription_output["transcription"]
 
+def load_transcript(transcript_file: str) -> list[tuple[float, float, str]]:
+    """:return: (start s, end s, text) for each line of a whisper.cpp JSON transcript"""
+    with open(transcript_file, "r", encoding="utf-8") as infile:
+        transcript = json.load(infile)["transcription"]
+    return [(line["offsets"]["from"] / 1000., line["offsets"]["to"] / 1000., line["text"].strip())
+            for line in transcript]
+
+
+def load_diarization(diarization_file: str) -> list[tuple[float, float, str]]:
+    """:return: (start s, end s, speaker id such as "SPEAKER_03") for each speaker turn"""
+    turns = []
     with open(diarization_file, "r") as infile:
-        diarization_output = infile.readlines()
-    diarization_output = [line.strip().split() for line in diarization_output]
-    speakers = [(float(start.split("=")[-1][:-1]), float(end.split("=")[-1][:-1]), speaker)
-                for start, end, speaker in diarization_output]
-
-    # TODO: the below logic sometimes mis-attributes speakers, as it doesn't check for total overlap ratio
-    #       but only checks the start timestamps of a speech segment.
-    # I have a list of tuples in `speakers` indicating the start time, end time, and the speaker.
-    # Eliminate overlaps by removing the overlapping speaker with the shortest duration.
-
-    # this code is ugly as heck
-    for idx in range(len(speakers)):
-        if speakers[idx] is None:
-            continue
-
-        start, end, speaker = speakers[idx]
-        for idx2 in range(idx + 1, len(speakers)):
-            if speakers[idx2] is None:
+        for line in infile:
+            if not line.strip():
                 continue
-            start2, end2, speaker2 = speakers[idx2]
-            if start2 < end and end2 > start:
-                if end - start > end2 - start2:
-                    speakers[idx2] = None
-                else:
-                    speakers[idx] = None
-                break
+            start, end, speaker = line.split()
+            turns.append((float(start.removeprefix("start=").removesuffix("s")),
+                          float(end.removeprefix("stop=").removesuffix("s")),
+                          speaker.removeprefix("speaker_")))
+    return turns
 
-    speakers = [speaker for speaker in speakers if speaker is not None]
+
+def attribute_speakers(transcript, turns) -> list[tuple[float, float, str, str]]:
+    """:return: (start, end, speaker id, text) for each transcript line that could be credited to a speaker"""
+    attributed = []
+    for start, end, text in transcript:
+        overlap = defaultdict(float)
+        for t_start, t_end, speaker in turns:
+            overlap[speaker] += max(0., min(end, t_end) - max(start, t_start))
+        if not overlap:
+            continue
+        speaker, best = max(overlap.items(), key=lambda kv: kv[1])
+        if best > 0 and best >= MIN_OVERLAP_FRACTION * (end - start):
+            attributed.append((start, end, speaker, text))
+    return attributed
+
+
+def write_speakers_template(speakers_file: str, attributed) -> None:
+    """Writes a speaker map to fill in, with each speaker's word count and their longest lines to recognise them by."""
+    lines_by_speaker = defaultdict(list)
+    for start, _, speaker, text in attributed:
+        lines_by_speaker[speaker].append((start, text))
+
+    def words(speaker):
+        return sum(len(text.split()) for _, text in lines_by_speaker[speaker])
+
+    template = {}
+    for speaker in sorted(lines_by_speaker, key=words, reverse=True):
+        longest = sorted(lines_by_speaker[speaker], key=lambda line: len(line[1]), reverse=True)[:SAMPLES_PER_SPEAKER]
+        template[speaker] = {
+            "name": "",
+            "words": words(speaker),
+            "samples": [f"[{int(s) // 3600}:{int(s) % 3600 // 60:02}:{int(s) % 60:02}] {text}" for s, text in sorted(longest)],
+        }
+    with open(speakers_file, "w", encoding="utf-8") as f:
+        json.dump(template, f, indent=2, ensure_ascii=False)
+
+
+def load_speakers_map(speakers_file: str) -> dict[str, str]:
+    """:return: speaker id -> caster name, for the speakers that were given a name"""
+    with open(speakers_file, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return {speaker: entry["name"] for speaker, entry in data.items() if entry.get("name")}
+
+
+def the_yap(transcript_file: str, diarization_file: str, speakers_file: str | None = None):
+    """
+    Counts words per caster and prints a table.
+    If speakers_file does not exist yet, a template is written there for you to fill in caster names.
+    :return: (time points in seconds, {caster: cumulative word count at each time point})
+    """
+    attributed = attribute_speakers(load_transcript(transcript_file), load_diarization(diarization_file))
+
+    speakers_map = {}
+    if speakers_file is not None:
+        if os.path.isfile(speakers_file):
+            speakers_map = load_speakers_map(speakers_file)
+        else:
+            write_speakers_template(speakers_file, attributed)
+            print(f"Wrote {speakers_file}: fill in each caster's \"name\" (use the samples to tell who is who), "
+                  f"leave non-casters blank, then run again.")
+        if not speakers_map:
+            print("No caster names set yet, showing raw speaker ids.")
+
+    def display_name(speaker):
+        return speakers_map.get(speaker, speaker)
+
+    # with a speaker map, only named casters are counted (the rest is music, ads, interviews...)
+    casters = sorted(set(speakers_map.values())) if speakers_map else sorted({s for _, _, s, _ in attributed})
 
     caster_yappage = defaultdict(int)
-
-    # todo: load speakers mapping from a data file
-    speakers_map = {
-        # "speaker_SPEAKER_02": "ChillierPear",
-        # "speaker_SPEAKER_03": "D I O",
-        # "speaker_SPEAKER_01": "Azer"
-
-        # "speaker_SPEAKER_04": "Doomsdau",
-        # "speaker_SPEAKER_03": "Damarsh",
-        # "speaker_SPEAKER_01": "SadShiba"
-
-        "speaker_SPEAKER_00": "shiba",
-        "speaker_SPEAKER_03": "t1g",
-        "speaker_SPEAKER_02": "miles",
-    }
-
+    other_yappage = defaultdict(int)
     time_points = []
     data_points = defaultdict(list)
-    all_speakers_set = set()
-    for _, _, speaker in speakers:
-        if speaker in speakers_map:
-            speaker = speakers_map[speaker]
-        all_speakers_set.add(speaker)
-
-    for yapping in transcript:
-        start, end = yapping["offsets"].values()
-        start = start / 1000.
-        text = yapping["text"]
-
-        for s_start, s_end, speaker in speakers:
-            if s_start <= start <= s_end and s_end - start > 0.5:
-                if speaker in speakers_map:
-                    speaker = speakers_map[speaker]
-                else:
-                    print(f"[{s_start} -> {s_end}] Unknown speaker {speaker}: {text}")
-                caster_yappage[speaker] += len(text.split())
-
-                time_points.append(start)
-                for _speaker in all_speakers_set:
-                    data_points[_speaker].append(caster_yappage[_speaker])
-                break
-
-
-    print("\n\n\n\n")
-
-    table_data = []
-
-    avg_words = sum(caster_yappage.values()) / len(caster_yappage)
-    stdev_words = stdev(caster_yappage.values())
-    for caster, words in caster_yappage.items():
-        if words == 0:
+    for start, _, speaker, text in attributed:
+        name = display_name(speaker)
+        if name not in casters:
+            other_yappage[name] += len(text.split())
             continue
-        table_data.append([caster, words, round((words - avg_words) / stdev_words, 2)])
+        caster_yappage[name] += len(text.split())
+        time_points.append(start)
+        for caster in casters:
+            data_points[caster].append(caster_yappage[caster])
 
-    table_data.sort(key=lambda x: x[2], reverse=True)
+    print()
+    if len(caster_yappage) >= 2:
+        avg_words = mean(caster_yappage.values())
+        stdev_words = stdev(caster_yappage.values())
+    else:
+        avg_words, stdev_words = 0, 0
+    table_data = [[caster, words, round((words - avg_words) / stdev_words, 2) if stdev_words else "-"]
+                  for caster, words in caster_yappage.items()]
+    table_data.sort(key=lambda row: row[1], reverse=True)
+    print(tabulate(table_data, ["caster", "words spoken", "z_yap"], tablefmt="simple_outline"))
 
-    print(tabulate((list(zip(*list(zip(*table_data))[:2]))),
-                   ["caster", "words spoken", "z_yap"],
-                   tablefmt="simple_outline"))
+    if other_yappage:
+        print("Not counted (no caster name): " +
+              ", ".join(f"{s} {w} words" for s, w in sorted(other_yappage.items(), key=lambda kv: -kv[1])))
+
     return time_points, data_points
