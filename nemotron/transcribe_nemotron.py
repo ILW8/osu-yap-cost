@@ -11,6 +11,7 @@ Chunks whose raw response is already there are not sent again, so re-running onl
 """
 import argparse
 import base64
+import difflib
 import io
 import json
 import math
@@ -118,14 +119,67 @@ def match_speakers(prev_segments, next_segments, window: tuple[float, float]) ->
     return mapping
 
 
+def squashed(words: list[tuple], run: int = 20, max_rate: float = 9.) -> set[int]:
+    """Indices of words whose timestamps the alignment squashed together: words in a run of `run` consecutive
+    words of one speaker that would be faster than `max_rate` words per second. Fast casting peaks near
+    8 words per second over 20 words; a failed alignment can cram 40 s of speech into 8 s (12+ per second).
+    :param words: (start, end, word, speaker) in the chunk's order"""
+    by_speaker = defaultdict(list)
+    for k, w in enumerate(words):
+        by_speaker[w[3]].append(k)
+    bad = set()
+    for ks in by_speaker.values():
+        for a in range(len(ks) - run + 1):
+            if words[ks[a + run - 1]][0] - words[ks[a]][0] < run / max_rate:
+                bad.update(ks[a:a + run])
+    return bad
+
+
+def choose_cut(prev: list[tuple], nxt: list[tuple], overlap: tuple[float, float],
+               max_disagreement: float = 1.) -> tuple[int, int]:
+    """
+    Where to switch from one chunk to the next in their overlap. The cut goes between two words that both
+    chunks transcribed at the same time (within max_disagreement seconds), so no word is lost or repeated.
+    Among those, it takes the cut that keeps the fewest squashed words (see squashed) from either chunk:
+    a chunk whose alignment failed in the overlap gives way to the other one there. Ties go to the cut
+    nearest the middle of the overlap, the furthest point from both chunks' edges.
+    :return: (last index used from prev, first index used from nxt)
+    """
+    mid = sum(overlap) / 2
+    pi = [k for k, w in enumerate(prev) if w[0] >= overlap[0] - 30]
+    ni = [k for k, w in enumerate(nxt) if w[0] <= overlap[1] + 30]
+    norm = lambda w: re.sub(r"\W", "", w[2].lower())
+    matcher = difflib.SequenceMatcher(None, [norm(prev[k]) for k in pi], [norm(nxt[k]) for k in ni], autojunk=False)
+    anchors = [(pi[a + d], ni[b + d]) for a, b, n in matcher.get_matching_blocks() for d in range(n)
+               if abs(prev[pi[a + d]][0] - nxt[ni[b + d]][0]) <= max_disagreement]
+    if not anchors:
+        print(f"  no words agree in the overlap {overlap[0]:.0f}-{overlap[1]:.0f}s: cutting at its middle")
+        return (max((k for k, w in enumerate(prev) if w[0] < mid), default=-1),
+                min((k for k, w in enumerate(nxt) if w[0] >= mid), default=len(nxt)))
+    bad_prev, bad_next = squashed(prev), squashed(nxt)
+
+    def cost(anchor):
+        # squashed overlap words this cut would use: prev's up to the anchor, nxt's after it
+        p, n = anchor
+        kept = (sum(k <= p and prev[k][0] >= overlap[0] for k in bad_prev)
+                + sum(k > n and nxt[k][0] <= overlap[1] for k in bad_next))
+        return kept, abs(prev[p][0] - mid)
+
+    best = min(anchors, key=cost)
+    kept, _ = cost(best)
+    midpoint_cut = min(anchors, key=lambda a: abs(prev[a[0]][0] - mid))
+    note = f", avoiding {cost(midpoint_cut)[0] - kept} squashed words" if best != midpoint_cut else ""
+    print(f"  cut at {prev[best[0]][0]:.1f}s (overlap middle {mid:.1f}s){note}; {kept} squashed words kept")
+    return best[0], best[1] + 1  # the anchor word itself comes from prev
+
+
 def stitch(chunks: list[tuple[float, float]], chunk_segments: list[list[dict]]) -> list[dict]:
     """Joins the chunks' segments into one transcript. Speaker ids of chunk 0 are global; later chunks are
-    mapped onto them via the overlap. Each chunk contributes the words that start between the overlap
-    midpoints around it. The cut is per word, not per segment: a segment that runs across a midpoint is
-    split there, because the next chunk transcribes the words after the midpoint again."""
-    merged = []
+    mapped onto them via the overlap. Each overlap is cut per word where choose_cut says, so a segment that
+    runs across the cut is split there; the words are then grouped into segments again."""
     used_ids = {int(s["speaker"][4:]) for s in chunk_segments[0] if s["speaker"][4:].isdigit()}
     n_global = max(used_ids, default=-1) + 1
+    chunk_words = []
     for i, segments in enumerate(chunk_segments):
         if i > 0:
             mapping = match_speakers(chunk_segments[i - 1], segments, (chunks[i][0], chunks[i - 1][1]))
@@ -135,13 +189,23 @@ def stitch(chunks: list[tuple[float, float]], chunk_segments: list[list[dict]]) 
                 n_global += 1
             for s in segments:
                 s["speaker"] = mapping[s["speaker"]]
-        lo = (chunks[i][0] + chunks[i - 1][1]) / 2 if i > 0 else -1
-        hi = (chunks[i + 1][0] + chunks[i][1]) / 2 if i + 1 < len(chunks) else math.inf
-        for s in segments:
-            words = [w for w in s["words"] if lo <= w[0] < hi]
-            if words:
-                merged.append({"start": words[0][0], "end": words[-1][1], "speaker": s["speaker"],
-                               "text": " ".join(w[2] for w in words), "words": words})
+        chunk_words.append([(*w, s["speaker"]) for s in segments for w in s["words"]])
+
+    first = [0] * len(chunks)
+    last = [len(words) - 1 for words in chunk_words]
+    for i in range(1, len(chunks)):
+        last[i - 1], first[i] = choose_cut(chunk_words[i - 1], chunk_words[i], (chunks[i][0], chunks[i - 1][1]))
+
+    merged = []
+    for i, words in enumerate(chunk_words):
+        for start, end, word, speaker in words[first[i]:last[i] + 1]:
+            if merged and merged[-1]["speaker"] == speaker and start - merged[-1]["end"] <= 1.5:
+                merged[-1]["end"] = end
+                merged[-1]["text"] += " " + word
+                merged[-1]["words"].append([start, end, word])
+            else:
+                merged.append({"start": start, "end": end, "speaker": speaker, "text": word,
+                               "words": [[start, end, word]]})
     return merged
 
 
