@@ -35,6 +35,20 @@ Then locally, count words with `yap_cost.load_attributed` + `count_yap` and a `d
 speaker file (first run writes it). Speaker ids are matched across chunks by the overlap, but a caster can still end
 up with several ids; give them all the same name.
 
+## Run on Google Colab (A100)
+
+`colab_nemotron.ipynb` does only the GPU work, on a Colab A100 runtime:
+
+1. Locally, `python nemotron/prepare_audio.py <Twitch VOD URL or file> <label>` writes
+   `audio/<label>_16k_mono.flac` (about a minute for a 90-minute VOD). Upload it to `caster-yap-cost/audio/` in
+   My Drive.
+2. In Colab, Run all. The notebook runs `setup.sh` (FP8 only) and `serve.sh` under `/content/nemotron`, transcribes
+   every FLAC in Drive's `audio/` that has no `out/<label>_nemotron.json` yet, saves each transcript and its chunk
+   responses to Drive's `out/`, then releases the runtime so it stops using compute units.
+
+The notebook clones this repository's `nemotron-transcribe` branch from GitHub, so changes must be pushed before it
+sees them.
+
 ## OWC 2024 grand final (112 min)
 
 About 5 minutes of GPU time (17–30 s per 15-minute chunk). Words per caster:

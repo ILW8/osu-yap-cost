@@ -166,3 +166,6 @@ cython_debug/
 # audio and plots
 *.wav
 data/*.png
+
+# 16 kHz audio made by nemotron/prepare_audio.py
+/audio/

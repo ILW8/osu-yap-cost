@@ -6,7 +6,7 @@
 set -eu
 VARIANT=${1:-FP8}
 shift || true
-ROOT=/data/caster-yap-cost
+ROOT=${ROOT:-/data/caster-yap-cost}
 source $ROOT/nemo-speech/.venv/bin/activate
 
 export CUDA_VISIBLE_DEVICES=0

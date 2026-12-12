@@ -1,13 +1,17 @@
 #!/bin/bash
-# Sets up NeMo Speech + vLLM 0.32 and downloads Nemotron 3.5 Transcribe FP8 and NVFP4 under /data/caster-yap-cost.
+# Sets up NeMo Speech + vLLM 0.33 and downloads Nemotron 3.5 Transcribe FP8 and NVFP4 under /data/caster-yap-cost.
+# Environment overrides: ROOT (install folder), VARIANTS (models to download, default "FP8 NVFP4"),
+# NEMO_REF (NeMo Speech commit; the default is the main commit this setup was tested with on 2026-12-06).
 set -u
-ROOT=/data/caster-yap-cost
+ROOT=${ROOT:-/data/caster-yap-cost}
+VARIANTS=${VARIANTS:-FP8 NVFP4}
+NEMO_REF=${NEMO_REF:-a12deb916b25e87ab957e2fbfcff79d9664009e1}
 mkdir -p $ROOT/models $ROOT/logs $ROOT/audio
 cd $ROOT
 
 (
   # model downloads, in parallel with the environment install
-  for v in FP8 NVFP4; do
+  for v in $VARIANTS; do
     uv tool run --from huggingface_hub hf download nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-$v \
       --local-dir $ROOT/models/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-$v > $ROOT/logs/download-$v.log 2>&1 \
       && echo "DOWNLOAD $v OK" >> $ROOT/logs/status || echo "DOWNLOAD $v FAILED" >> $ROOT/logs/status
@@ -16,8 +20,13 @@ cd $ROOT
 
 (
   set -e
-  [ -d nemo-speech ] || git clone -q https://github.com/NVIDIA-NeMo/Speech.git nemo-speech
+  if [ ! -d nemo-speech ]; then
+    git init -q nemo-speech
+    git -C nemo-speech remote add origin https://github.com/NVIDIA-NeMo/Speech.git
+  fi
   cd nemo-speech
+  git fetch -q --depth 1 origin "$NEMO_REF"
+  git checkout -q FETCH_HEAD
   git log -1 --format='nemo-speech %h %cd'
   uv venv -q --python 3.13 .venv
   UV_PROJECT_ENVIRONMENT=$PWD/.venv uv sync --extra asr --extra vllm --locked --no-install-project
